@@ -1,1 +1,22 @@
+# 🖥️ Prototipo Navegable | Proyecto Villa de Guaduas
 
+Este directorio contiene la maquetación interactiva e interfaz gráfica de usuario del sistema de gestión de inventario de materias primas para **Villa de Guaduas**, desarrollada durante el **Trimestre 3**.
+
+---
+
+## 🎯 Propósito del Prototipo
+
+* **Validación visual y funcional:** Permitir visualizar de forma interactiva la estructura, navegación y flujo de pantallas del sistema antes de su implementación final.
+* **Experiencia de usuario (UX/UI):** Definir la distribución de componentes, formularios y vistas principales enfocadas en la facilidad de uso para la gestión operativa de materias primas.
+* **Base para desarrollo:** Servir como referencia directa para la construcción del frontend y su integración con la base de datos.
+
+---
+
+## 🛠️ Tecnologías Utilizadas
+
+* **HTML5** para la estructuración semántica de las vistas.
+* **CSS3 / Bootstrap 5** para el diseño visual, identidad cromática y adaptabilidad responsiva.
+
+---
+
+*Proyecto Formativo — Villa de Guaduas | Trimestre 3*
