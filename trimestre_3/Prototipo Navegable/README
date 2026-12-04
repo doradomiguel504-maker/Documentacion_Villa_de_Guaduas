@@ -1,22 +1,32 @@
 # 🖥️ Prototipo Navegable | Proyecto Villa de Guaduas
 
-Este directorio contiene la maquetación interactiva e interfaz gráfica de usuario del sistema de gestión de inventario de materias primas para **Villa de Guaduas**, desarrollada durante el **Trimestre 3**.
+![Fase](https://img.shields.io/badge/Fase-Trimestre%203-blue)
+![Tecnología](https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3%20%7C%20Bootstrap%205-orange)
+
+Este directorio contiene la maquetación interactiva e interfaz gráfica de usuario (UI) del sistema de **gestión de inventario de materias primas** para **Villa de Guaduas**, desarrollada durante el **Trimestre 3**.
 
 ---
 
-## 🎯 Propósito del Prototipo
+## 🎯 Propósito
 
-* **Validación visual y funcional:** Permitir visualizar de forma interactiva la estructura, navegación y flujo de pantallas del sistema antes de su implementación final.
-* **Experiencia de usuario (UX/UI):** Definir la distribución de componentes, formularios y vistas principales enfocadas en la facilidad de uso para la gestión operativa de materias primas.
-* **Base para desarrollo:** Servir como referencia directa para la construcción del frontend y su integración con la base de datos.
-
----
-
-## 🛠️ Tecnologías Utilizadas
-
-* **HTML5** para la estructuración semántica de las vistas.
-* **CSS3 / Bootstrap 5** para el diseño visual, identidad cromática y adaptabilidad responsiva.
+* **Validación visual:** Simular la navegación, distribución de componentes y flujos operativos antes de su desarrollo e integración con la base de datos.
+* **Experiencia de usuario:** Garantizar una interfaz intuitiva y responsiva para el control de insumos, lotes, movimientos y proveedores.
 
 ---
 
-*Proyecto Formativo — Villa de Guaduas | Trimestre 3*
+## 🛠️ Tecnologías
+
+* **HTML5** para la estructura semántica.
+* **CSS3 y Bootstrap 5** para el diseño visual y adaptabilidad en distintos dispositivos.
+
+---
+
+## 👥 Equipo de Desarrollo (ADSO — Ficha 3411004)
+
+* Daniel Ricardo Borbón Sandoval
+* Cristhian Felipe Ariza Torres
+* Miguel Ángel Dorado Colorado
+* Yersy Esteban Carrillo Olivera
+* Emanuel José De Hoyos Hoyos
+
+*SENA — Centro de Electricidad, Electrónica y Telecomunicaciones (CEET)*
